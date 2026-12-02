@@ -6,7 +6,6 @@ description = "Open Geo Service instance for Norway"
 dependencies = [
     "open-geo-service[server] @ git+https://github.com/dhis2/open-geo-service.git",
     "senorge-geoservice-plugin @ git+https://github.com/MasterMaps/senorge-geoservice-plugin.git",
-    "dhis2eo>=1.2.1",
 ]
 
 [tool.uv]
